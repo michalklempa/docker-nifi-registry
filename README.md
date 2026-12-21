@@ -15,6 +15,8 @@
 
 # Unofficial Docker Image For NiFi Registry
 
+> **This repository is archived and no longer maintained** (last release 2020). Apache NiFi Registry now lives in the [Apache NiFi](https://github.com/apache/nifi) codebase (`nifi-registry/`), and NiFi can also version flows directly against Git hosts through its built-in flow registry clients. Open issues are kept for reference only.
+
 This README.md is trimmed by hub.docker.com. Full version:
 
 # See [http://github.com/michalklempa/docker-nifi-registry/](http://github.com/michalklempa/docker-nifi-registry/)
